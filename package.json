@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AppeironGlobalSolutions/crossup-shopify-connector.git"
+    "url": "git+https://github.com/boost-your-sales/crossup-shopify-connector.git"
   },
   "scripts": {
     "lint": "biome check src test",

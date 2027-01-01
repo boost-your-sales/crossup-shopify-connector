@@ -77,7 +77,7 @@ Para mandar, seguí en [5 · La carga inicial](#5--la-carga-inicial-una-vez).
 
 ## 4 · Que corra solo, en Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAppeironGlobalSolutions%2Fcrossup-shopify-connector&project-name=crossup-shopify-connector&repository-name=crossup-shopify-connector&env=SHOPIFY_SHOP,SHOPIFY_CLIENT_ID,SHOPIFY_CLIENT_SECRET,CROSSUP_CONNECTION_ID,CROSSUP_CONNECTOR_TOKEN,CRON_SECRET&envDescription=Tu%20tienda%2C%20tu%20app%20de%20Shopify%20y%20tu%20conexi%C3%B3n%20de%20CrossUp&envLink=https%3A%2F%2Fgithub.com%2FAppeironGlobalSolutions%2Fcrossup-shopify-connector%23variables)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fboost-your-sales%2Fcrossup-shopify-connector&project-name=crossup-shopify-connector&repository-name=crossup-shopify-connector&env=SHOPIFY_SHOP,SHOPIFY_CLIENT_ID,SHOPIFY_CLIENT_SECRET,CROSSUP_CONNECTION_ID,CROSSUP_CONNECTOR_TOKEN,CRON_SECRET&envDescription=Tu%20tienda%2C%20tu%20app%20de%20Shopify%20y%20tu%20conexi%C3%B3n%20de%20CrossUp&envLink=https%3A%2F%2Fgithub.com%2Fboost-your-sales%2Fcrossup-shopify-connector%23variables)
 
 El botón copia este repo a tu GitHub, te pide las seis variables obligatorias y
 lo despliega. `CRON_SECRET` es cualquier texto largo al azar, por ejemplo la
